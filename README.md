@@ -2,20 +2,36 @@
 
 Everything in this folder is uploaded as-is to the GitHub repository **`fluffytailapps.github.io`**
 (in the GitHub organization `fluffytailapps`), which GitHub Pages publishes at
-**https://fluffytailapps.github.io**.
+**https://fluffytailapps.github.io**. This folder is the one place for the website of **all** FluffyTail apps
+(it used to live inside the ListFox project as `ListApp/website`).
 
 | File | Published at | Purpose |
 |---|---|---|
-| `index.html` | https://fluffytailapps.github.io/ | Developer start page (enter as "Website" in the Play Console) |
-| `app-ads.txt` | https://fluffytailapps.github.io/app-ads.txt | IAB Tech Lab app-ads.txt: AdMob checks it at the domain root. One file covers all FluffyTail apps |
-| `listfox/privacy-policy.html` | https://fluffytailapps.github.io/listfox/privacy-policy.html | ListFox privacy policy (Play Console + AdMob consent message) |
-| `listfox/terms.html` | https://fluffytailapps.github.io/listfox/terms.html | ListFox terms of service (Play Console trader / terms field) |
-| `images/` | https://fluffytailapps.github.io/images/… | Logo, favicon and three app screenshots used by the start page (upload the whole folder) |
+| `index.html` | https://fluffytailapps.github.io/ | Studio start page: one card per app (enter as "Website" in the Play Console of any app) |
+| `assets/site.css` | …/assets/site.css | The shared design for all pages (orange, light/dark) |
+| `app-ads.txt` | https://fluffytailapps.github.io/app-ads.txt | IAB app-ads.txt: AdMob checks it at the domain root. **One file covers all FluffyTail apps** (same publisher ID) |
+| `listfox/index.html` | …/listfox/ | ListFox page |
+| `listfox/privacy-policy.html` | …/listfox/privacy-policy.html | ListFox privacy policy (Play Console + AdMob consent message). **Address must not change** |
+| `listfox/terms.html` | …/listfox/terms.html | ListFox terms of service. **Address must not change** |
+| `timefox/index.html` | …/timefox/ | TimeFox page |
+| `timefox/privacy-policy.html` | …/timefox/privacy-policy.html | TimeFox privacy policy (linked from the app's About) |
+| `timefox/terms.html` | …/timefox/terms.html | TimeFox terms of service (linked from the app's About) |
+| `images/` | …/images/… | Logos, favicon and screenshots (`<app>-…` file names) |
 | `.nojekyll` | – | Tells GitHub Pages to publish files unchanged |
 
-The start page says "Coming soon to Google Play". When ListFox is public, replace that with a link to
-`https://play.google.com/store/apps/details?id=com.fluffytailapps.listfox` (Google's official "Get it on Google Play"
+## Adding a new app
+1. Make a folder named like the app in lowercase (e.g. `newfox/`), copy `timefox/index.html`,
+   `privacy-policy.html` and `terms.html` into it and change the texts.
+2. Put its logo and screenshots into `images/` as `newfox-logo.png`, `newfox-….jpg`.
+3. On the start page `index.html`, copy one `<a class="app-card">` block and adapt it; add the app to the
+   nav links and the footer (privacy + terms).
+4. `app-ads.txt` stays as it is.
+
+## When an app goes live on Google Play
+Replace its "Coming soon to Google Play" with a link to
+`https://play.google.com/store/apps/details?id=com.fluffytailapps.<app>` (Google's official "Get it on Google Play"
 badge may be used, following Google's badge guidelines).
 
-If the organization name `fluffytailapps` is not available, the address changes accordingly
-(e.g. `fluffytail-apps.github.io`): update the URLs in `store/listing-en.md` too.
+## Screenshots
+TimeFox's page shows its logo until store screenshots exist; then add three like ListFox's
+(`.shots` block in `listfox/index.html`).
