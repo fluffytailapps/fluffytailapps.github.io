@@ -33,5 +33,5 @@ Replace its "Coming soon to Google Play" with a link to
 badge may be used, following Google's badge guidelines).
 
 ## Screenshots
-TimeFox's page shows its logo until store screenshots exist; then add three like ListFox's
-(`.shots` block in `listfox/index.html`).
+Each app page shows three phone screenshots (`.shots` block), 420 × 601 JPG, cut from the store screenshots
+(`images/<app>-….jpg`).
