@@ -16,6 +16,9 @@ Everything in this folder is uploaded as-is to the GitHub repository **`fluffyta
 | `timefox/index.html` | …/timefox/ | TimeFox page |
 | `timefox/privacy-policy.html` | …/timefox/privacy-policy.html | TimeFox privacy policy (linked from the app's About) |
 | `timefox/terms.html` | …/timefox/terms.html | TimeFox terms of service (linked from the app's About) |
+| `lyricsfox/index.html` | …/lyricsfox/ | LyricsFox page (logo and screenshots still to come) |
+| `lyricsfox/privacy-policy.html` | …/lyricsfox/privacy-policy.html | LyricsFox privacy policy (Play Console + AdMob consent message). **Address must not change** |
+| `lyricsfox/terms.html` | …/lyricsfox/terms.html | LyricsFox terms of service |
 | `images/` | …/images/… | Logos, favicon and screenshots (`<app>-…` file names) |
 | `.nojekyll` | – | Tells GitHub Pages to publish files unchanged |
 
